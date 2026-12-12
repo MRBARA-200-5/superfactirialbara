@@ -1,0 +1,6 @@
+{
+  "name": "Mr. Superfactirialbara Grand Prix",
+  "description": "3D Capybara Grand Prix racing game starring Mr. Superfactirialbara with 20 gradation racers, free skins, customizable cars, gold coins, money gold, gold rain, 6 difficulties, and per-track minute limits.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
